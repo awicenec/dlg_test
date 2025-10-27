@@ -1,6 +1,6 @@
 {
     "modelData": {
-        "filePath": "daliuge/palettes/project_name.palette",
+        "filePath": "daliuge/palettes/dlg_test.palette",
         "fileType": "Palette",
         "shortDescription": "",
         "detailedDescription": "",
@@ -143,8 +143,8 @@
                 },
                 {
                     "name": "func_name",
-                    "value": "project_name.pyfuncs.my_example_multiplier",
-                    "defaultValue": "project_name.pyfuncs.my_example_multiplier",
+                    "value": "dlg_test.pyfuncs.my_example_multiplier",
+                    "defaultValue": "dlg_test.pyfuncs.my_example_multiplier",
                     "description": "Complete import path of function",
                     "type": "str",
                     "fieldType": "ComponentParameter",

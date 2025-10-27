@@ -1,7 +1,7 @@
 import pytest
 
-from project_name.apps import MyAppDROP
-from project_name.data import MyDataDROP
+from dlg_test.apps import MyAppDROP
+from dlg_test.data import MyDataDROP
 
 given = pytest.mark.parametrize
 

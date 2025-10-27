@@ -1,13 +1,13 @@
 # __main__ is not required for DALiuGE components.
 import argparse  # pragma: no cover
 
-from project_name.apps import MyAppDROP  # pragma: no cover
+from dlg_test.apps import MyAppDROP  # pragma: no cover
 
 
 def main() -> None:  # pragma: no cover
     """
     The main function executes on commands:
-    `python -m project_name` and `$ project_name `.
+    `python -m dlg_test` and `$ dlg_test `.
 
     This is your program's entry point.
 
@@ -21,15 +21,15 @@ def main() -> None:  # pragma: no cover
         * Run an application (Flask, FastAPI, Django, etc.)
     """
     parser = argparse.ArgumentParser(
-        description="project_name.",
-        epilog="Enjoy the project_name functionality!",
+        description="dlg_test.",
+        epilog="Enjoy the dlg_test functionality!",
     )
     # This is required positional argument
     parser.add_argument(
         "name",
         type=str,
         help="The username",
-        default="author_name",
+        default="awicenec",
     )
     # This is optional named argument
     parser.add_argument(
