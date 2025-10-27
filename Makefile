@@ -116,7 +116,6 @@ palette: ## Make a palette for dlg_test
 	@echo "Using dlg_paletteGen to produce a palette..."
 	@dlg_paletteGen dlg_test -rs daliuge/palettes/dlg_test.palette
 	@echo "Palette 'dlg_test.palette' generated."
-	@rm output.xml
 
 .PHONY: init
 init:             ## Initialize the project based on an application template.
